@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="31ed7c1a-5c51-46e4-86c4-95ebaa689d63" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/RevShop.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -193,6 +192,7 @@
       <option name="presentableId" value="Default" />
       <updated>1769226889163</updated>
       <workItem from="1770050211442" duration="246000" />
+      <workItem from="1770050518958" duration="915000" />
     </task>
     <servers />
   </component>
